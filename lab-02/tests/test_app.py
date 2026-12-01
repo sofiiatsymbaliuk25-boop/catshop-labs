@@ -40,3 +40,4 @@ def test_price_partner_down_gives_502(client, monkeypatch):
 
     monkeypatch.setattr(shop.requests, "get", boom)
     assert client.get("/price/MK-II").status_code == 502
+
